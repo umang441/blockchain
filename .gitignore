@@ -1,0 +1,28 @@
+# Dependency directories
+node_modules/
+build/
+.venv/
+env/
+venv/
+
+# Environment variables
+.env
+
+# Truffle artifacts
+contracts/migrations/
+flat/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Hyperledger Fabric
+fabric-samples/
+bin/
+config/
+wallet/
+
+# System files
+.DS_Store
+Thumbs.db

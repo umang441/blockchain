@@ -1,0 +1,31 @@
+{
+  "name": "blockchain-lab-experiments",
+  "version": "1.0.0",
+  "description": "Complete Blockchain Lab Repository with Solidity, Truffle, Ganache, MetaMask, Web3.js, Web3.py, and Hyperledger Fabric.",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "npm install && pip install -r requirements.txt",
+    "test:exp1": "cd experiment-1-truffle-ganache && truffle test",
+    "test:exp3": "cd experiment-3-solidity-truffle && truffle test",
+    "compile:all": "truffle compile"
+  },
+  "keywords": [
+    "blockchain",
+    "solidity",
+    "truffle",
+    "ganache",
+    "ethereum",
+    "hyperledger",
+    "web3"
+  ],
+  "author": "Antigravity AI",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "web3": "^4.1.1",
+    "@openzeppelin/contracts": "^5.0.0"
+  },
+  "devDependencies": {
+    "truffle": "^5.11.5"
+  }
+}
